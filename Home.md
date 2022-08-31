@@ -16,7 +16,7 @@ Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennettuja skriptejä,
 
 # PostgreSQL
 
-Kehitysympäristön tietokantapalvelimena on **PostgreSQL server 14** ja sen asennuspaketin lataus tapahtuu opoiteesta: [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+Kehitysympäristön tietokantapalvelimena on **PostgreSQL server 14** ja sen asennuspaketin lataus tapahtuu osoitteesta: [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 
 * Asennushakemisto: `C:\Program Files\PostgreSQL\14`
 * Datahakemisto: `C:\Program Files\PostgreSQL\14\data`
