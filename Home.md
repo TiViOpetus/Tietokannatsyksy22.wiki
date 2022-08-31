@@ -15,11 +15,14 @@ Konsolisovelluksen suunnittelu ja testaus | [https://github.com/Raision-seudun-k
 Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennettuja skriptejä, hänelle on annattava suoritusoikeus: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
 
 # PostgreSQL
-Asennushakemisto: `C:\Program Files\PostgreSQL\14`
-Datahakemisto: `C:\Program Files\PostgreSQL\14\data`
-Pääkäyttäjä: `postgres`, salasana `Q2werty` 
-TCP-porttinumero: `5432`
-Maa-asetus: `Finnish - Finland`
+
+Kehitysympäristön tietokantapalvelimena on **PostgreSQL server 14** ja sen asennuspaketin lataus tapahtuu opoiteesta: [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+
+* Asennushakemisto: `C:\Program Files\PostgreSQL\14`
+* Datahakemisto: `C:\Program Files\PostgreSQL\14\data`
+* Pääkäyttäjä: `postgres`, salasana `Q2werty` 
+* TCP-porttinumero: `5432`
+* Maa-asetus: `Finnish - Finland`
 
 ```
 Installation Directory: C:\Program Files\PostgreSQL\14
