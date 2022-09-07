@@ -9,6 +9,7 @@ PyQt5 käyttöliittymät | [https://github.com/TiViOpetus/QtUIharjoituksia](http
 Varastonhallintaohjelman suunnittelu | [https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/wiki](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta/wiki)
 Varastonhallintaohjelman työkalut | [https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools](https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools)
 Konsolisovelluksen suunnittelu ja testaus | [https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/wiki](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/wiki)
+Syksyn 2021 tietokantarepositorion Wiki-sivut | https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/wiki
 
 ## PowerShell-skriptien salliminen
 Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennettuja skriptejä, hänelle on annettava suoritusoikeus: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
