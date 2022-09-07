@@ -40,7 +40,7 @@ Installation Log: C:\Users\JaniL\AppData\Local\Temp\install-postgresql.log
 ## Laajennukset
 * .NET-tietokanta-ajuri: `C:\Program Files (x86)\PostgreSQL\Npgsql`
 * JDBC-ajuri: `C:\Program Files (x86)\PostgreSQL\pgJDBC`
-* psqlODBC `C:\Program Files\PostgreSQL\psqlODBC`
+* ODBC-ajuri `C:\Program Files\PostgreSQL\psqlODBC`
 * pgAgent: Windows-käyttäjätunnus `postgres` ja salasana `Q2werty`
 * PgBouncer-hakemisto: `C:\Program Files (x86)\PgBouncer` ja portti `6432`
 * Apache-webpalvelin: `C:\Program Files (x86)\edb\pem\httpd` portti `8080`
