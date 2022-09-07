@@ -9,7 +9,7 @@ Perinteisesti kaupallishallinnolliset tietokannat ovat olleet SQL-pohjaisia (Str
 ### Lähtötiedot
 Järjestelmään halutaan syöttää:
 
-* opiskelijan tiedot -> henkilö ja yhteystiedot
+* opiskelijan tiedot -> henkilö- ja yhteystiedot
 * ryhmän tiedot -> luokka tai muu ryhmä, jossa opiskelee
 * tietokoneen tiedot -> mallitiedot ja keskeiset ominaisuudet (muisti, levytila jne.)
 * lainaustapahtuman tiedot -> lainaus- ja palautuspäivä
