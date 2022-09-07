@@ -44,3 +44,6 @@ Installation Log: C:\Users\JaniL\AppData\Local\Temp\install-postgresql.log
 * pgAgent: Windows-käyttäjätunnus `postgres` ja salasana `Q2werty`
 * PgBouncer-hakemisto: `C:\Program Files (x86)\PgBouncer` ja portti `6432`
 * Apache-webpalvelin: `C:\Program Files (x86)\edb\pem\httpd` portti `8080`
+
+# SQL Power Architect
+Käsitemallien (Entity Relationship model) luomiseen käytetään vanhaa sovellusta, jonka käyttöön ja JDBC-ajurien asentamiseen voi tutustua syksyn 2021  [tietokantarepositoriossa](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/wiki/PostgreSQL#sql-power-architect)
