@@ -44,3 +44,21 @@ Tulosjoukko näyttää seuraavalta:
 ![image](https://user-images.githubusercontent.com/24242044/191193420-895a03da-2527-444e-8738-4d4f4d0c76e7.png)
 
 Noora Niemisellä on ryhmä, mutta siinä ei vielä ole opiskelijoita (etunimi ja sukunimi ovat NULL-arvoja)
+
+### Oikea ulkoliitos
+Oikealla ulkoliitoksella saadaan esimerkin opiskelija-taulun kaikki rivit ja vastin rivit ryhmä-taulusta. Opiskelijaa, jolla ei ole ryhmää ei voi syöttää, koska ryhmän nimi on pakollinen (not null).
+
+```sql
+SELECT a.nimi, a.vastuuopettaja, b.etunimi, b.sukunimi 
+FROM ryhma a RIGHT OUTER JOIN  opiskelija b ON a.nimi = b.nimi
+```
+Tulosjoukosta puuttuu nyt Noora Nieminen, koska hänen ryhmäänsä ei ole millään opiskelijalla.
+
+### Täydellinen ulkoliitos
+Jos halutaan molemmista tauluista kaikki rivit, käytetään täydellistä ulkoliitosta (full outer join):
+
+```sql
+SELECT a.nimi, a.vastuuopettaja, b.etunimi, b.sukunimi 
+FROM ryhma a FULL OUTER JOIN  opiskelija b ON a.nimi = b.nimi
+```
+![image](https://user-images.githubusercontent.com/24242044/191204051-4f0ebe8b-9726-42a2-9460-ec8f34d11bb0.png)
