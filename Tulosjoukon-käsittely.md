@@ -1,6 +1,16 @@
 # Tulosjoukko
 Kyselyn tulokset muodostavat ns. tulosjoukon (result set). Tulosjoukkoa voi käyttää toisen kyselyn ehtona, jolloin kyseessä on alikysely (sub query). Tulosjoukkoja voidaan myös käsitellä joukko-opillisilla (set theory) operaatioilla.
 
+## Alikysely
+Kun kyselyn ehtona käytetään toisen kyselyn tulosjoukko, puhutaan alikyselystä Seuraavassa esimerkissä on alikysely:
+
+```sql
+SELECT b.etunimi, b.sukunimi, b.opiskelijanumero FROM opiskelija b
+WHERE b.nimi IN 
+	(SELECT a.nimi FROM ryhma a
+	WHERE a.vastuuopettaja = 'Mikko Viljanen')
+```
+IN-lauseessa on alikysely, jolla haetaan Mikko Viljasen ohjaamat ryhmät. Nämä ovat ehtona opiskelijatietojen pääkyselyssä.
 ## Unioni
 Unionissa yhdistetään kaksi tai useampia tulosjoukkoja. Jos jokin alkio (tietue) esiintyy useammassa tulosjoukossa, se on yhdistelmässä kuitenkin vain kerran. Seuraavassa esimerkissä yhdistetään kaksi taulu unionin avulla:
 
@@ -43,3 +53,5 @@ EXCEPT
 -- Valitaan eläkeläiset
 SELECT a.nimi FROM elakkeella a
 ```
+
+Joukko-opilliset operaatiot yksinkertaistavat tulosjoukkojen käsittelyä. Kaikki SQL-tietokannat eivät tue joukko-oppia. Esimerkkejä ongelman kiertämistestä löytyy 
