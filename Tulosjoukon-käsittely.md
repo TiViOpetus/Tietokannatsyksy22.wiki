@@ -2,7 +2,7 @@
 Kyselyn tulokset muodostavat ns. tulosjoukon (result set). Tulosjoukkoa voi käyttää toisen kyselyn ehtona, jolloin kyseessä on alikysely (sub query). Tulosjoukkoja voidaan myös käsitellä joukko-opillisilla (set theory) operaatioilla.
 
 ## Alikysely
-Kun kyselyn ehtona käytetään toisen kyselyn tulosjoukkoa, puhutaan alikyselystä Seuraavassa esimerkissä on alikysely:
+Kun kyselyn ehtona käytetään toisen kyselyn tulosjoukkoa, puhutaan alikyselystä. Seuraavassa esimerkissä on alikysely:
 
 ```sql
 SELECT b.etunimi, b.sukunimi, b.opiskelijanumero FROM opiskelija b
