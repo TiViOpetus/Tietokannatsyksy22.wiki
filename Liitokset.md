@@ -62,3 +62,12 @@ SELECT a.nimi, a.vastuuopettaja, b.etunimi, b.sukunimi
 FROM ryhma a FULL OUTER JOIN  opiskelija b ON a.nimi = b.nimi
 ```
 ![image](https://user-images.githubusercontent.com/24242044/191204051-4f0ebe8b-9726-42a2-9460-ec8f34d11bb0.png)
+
+## Luonnollinen liitos
+Jotkut tietokannan hallintajärjestelmät tukevat luonnollista liitosta (natural join). Siinä taulut liitetään toisiinsa saman nimisten kenttien perusteella eikä `ON`-määrettä käytetä lainkaan. Luonnollinen liitos vastaa sisäliitosta.
+
+```sql
+SELECT a.nimi, a.vastuuopettaja, b.etunimi, b.sukunimi 
+FROM ryhma a NATURAL JOIN  opiskelija b 
+```
+> ☠️ Luonnollinen liitos on poistettu monista tietokannanhallintajärjestelmistä, koska se käyttää taulujen kaikkia saman nimisiä kenttiä ja tulosjoukko saattaa olla puuta-heinää. Vältä käyttöä ja korvaa se sisäliitoksella, jos joudut muokkaamaan toisen tekemää SQL-koodia.
