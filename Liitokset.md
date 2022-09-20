@@ -43,4 +43,4 @@ Tulosjoukko näyttää seuraavalta:
 
 ![image](https://user-images.githubusercontent.com/24242044/191193420-895a03da-2527-444e-8738-4d4f4d0c76e7.png)
 
-Noora Niemellä on ryhmä, mutta siinä ei vielä ole opiskelijoita (etunimi ja sukunimi ovat NULL-arvoja)
+Noora Niemisellä on ryhmä, mutta siinä ei vielä ole opiskelijoita (etunimi ja sukunimi ovat NULL-arvoja)
