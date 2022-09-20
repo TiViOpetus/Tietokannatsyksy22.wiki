@@ -17,4 +17,30 @@ Tulosjoukko on seuraava:
 
 
 Esimerkissä ryhmä-taulun nimi-kentässä ja opiskelija-taulun nimi-kentässä pitää olla sama arvo, jotta tiedot päätyvät tulosjoukkoon (result set).
-Ilman liitosehtoa saataisiin järjettömiä tuloksia eli ns. karteesinen tulo (Cartesian product)
+Ilman liitosehtoa saataisiin järjettömiä tuloksia eli ns. karteesinen tulo (Cartesian product). Seuraavassa esimerkissä liitosehtoa ei ole määritelty ja tuloksena on ryhmä-taulun rivimäärä x opiskelija-taulun rivimäärä tuloksia. Tämä on ns. ristiliitos (cross join) johon ei käytännössä koskaan pyritä.
+
+```sql
+SELECT a.nimi, a.vastuuopettaja, b.etunimi, b.sukunimi 
+FROM ryhma a, opiskelija b
+```
+
+Tulosjoukko näyttää tältä:
+
+![image](https://user-images.githubusercontent.com/24242044/191190464-fc6572a0-cbc2-4b45-9340-fe71a1bebec7.png)
+
+## Ulkoliitokset
+Joskus halutaan toisesta taulusta kaikki rivit ja toisesta vain vastinrivit. Tällöin käytetään ulkoliitoksia. Niitä on kolme eri tyyppiä.
+
+### Vasen ulkoliitos
+Vasenta ulkoliitosta (left outer join) käytettäessä kyselyn vasemmasta taulusta halutaan kaikki rivit ja oikeanpuoleissta vain vastin rivit. Seuraavassa esimerkissä vasen ulkoliitos:
+
+```sql
+SELECT a.nimi, a.vastuuopettaja, b.etunimi, b.sukunimi 
+FROM ryhma a LEFT OUTER JOIN  opiskelija b ON a.nimi = b.nimi
+```
+
+Tulosjoukko näyttää seuraavalta:
+
+![image](https://user-images.githubusercontent.com/24242044/191193420-895a03da-2527-444e-8738-4d4f4d0c76e7.png)
+
+Noora Niemellä on ryhmä, mutta siinä ei vielä ole opiskelijoita (etunimi ja sukunimi ovat NULL-arvoja)
