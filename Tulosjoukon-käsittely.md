@@ -54,4 +54,5 @@ EXCEPT
 SELECT a.nimi FROM elakkeella a
 ```
 
-Joukko-opilliset operaatiot yksinkertaistavat tulosjoukkojen käsittelyä. Kaikki SQL-tietokannat eivät tue joukko-oppia. Esimerkkejä ongelman kiertämistestä löytyy 
+Joukko-opilliset operaatiot yksinkertaistavat tulosjoukkojen käsittelyä. Kaikki SQL-tietokannat eivät tue joukko-oppia. Esimerkkejä ongelman kiertämistestä löytyy [ict-opinnot-sivustosta](http://ict-opinnot.raseko.fi/_layouts/15/start.aspx#/Arkisto/Forms/AllItems.aspx?RootFolder=%2FArkisto%2FTietokantojen%20perusteet&FolderCTID=0x01200052CBE0D9A848BB4797642D3AAFB5243F&View=%7B382500F7%2DF2CF%2D4098%2DB5FF%2D662CDDE4D886%7D) 
+< :warning: Edellinen linkki toimii muualla paitsi opetusverkon luokissa. Jos olet luokassa url:n alkuosa pitää olla `//http://ict-opinnot.starasoft.intra`
